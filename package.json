@@ -1,0 +1,19 @@
+{
+  "name": "firefox-vpn-render",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VLESS + WebSocket + TLS relay to Firefox IP Protection (Fastly CONNECT edge) for Render",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test:unit": "node test/unit_test.mjs",
+    "test:proto": "node test/proto_test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
